@@ -1,0 +1,278 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Research — Prof. G. C. Nandi</title>
+<meta name="description" content="Research programme of Prof. G. C. Nandi: Generative AI, robot grasping, mobile manipulation, bipedal locomotion, emotion recognition, and doctoral supervision.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600;9..144,700&family=Source+Serif+4:ital,wght@0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#main">Skip to content</a>
+
+<header class="site">
+  <div class="nav-inner">
+    <a class="brand" href="index.html">G. C. Nandi <small>IIIT&nbsp;Allahabad</small></a>
+    <nav class="primary" aria-label="Primary">
+      <a href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="research.html" aria-current="page">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="study-materials.html">Study Materials</a>
+      <a href="fun-stuff.html">Fun Stuff</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <div class="page-header wrap">
+    <span class="eyebrow">Research programme</span>
+    <h1>Robotics and Artificial Intelligence</h1>
+    <p class="lede">Broad research area: Robotics and Artificial Intelligence, with current emphasis on Generative AI, intelligent robot grasping, and mobile manipulation.</p>
+    <div class="chipbar">
+      <a href="#genai">Generative AI &amp; grasping</a>
+      <a href="#manipulation">Robot manipulation</a>
+      <a href="#emotion">Emotion recognition</a>
+      <a href="#funding">Sponsored projects</a>
+      <a href="#phd">Doctoral graduates</a>
+    </div>
+  </div>
+
+  <section id="genai">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Generative AI · Grasping · Mobile Manipulation</span>
+        <h2>Current work</h2>
+      </div>
+
+      <details class="group" open>
+        <summary>GRIM — Grasp Re-alignment via Iterative Matching <span class="tag">AAAI 2026 · ICML 2025 WM workshop</span></summary>
+        <div class="body">
+          <p>Task-Oriented Grasping (TOG) requires robots to select grasps that are functionally appropriate for a specified task — understanding task semantics, object affordances, and functional constraints. GRIM is a training-free framework that leverages Video Generation Models together with a retrieve–align–transfer pipeline, and can build a memory of object–task exemplars from web images, human demonstrations, or generative models. Retrieved task-oriented grasps are transferred and refined against geometrically stable candidate grasps to ensure both functional suitability and physical feasibility, achieving state-of-the-art performance on standard TOG benchmarks.</p>
+          <p><a href="https://grim-tog.github.io/" target="_blank" rel="noopener">Code, dataset &amp; appendix →</a> · <a href="https://arxiv.org/abs/2506.15607" target="_blank" rel="noopener">ICML 2025 WM workshop paper →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>Cognitive Planning for Object Goal Navigation using Generative AI Models <span class="tag">NeurIPS 2024, OWA workshop</span></summary>
+        <div class="body">
+          <p>A framework that uses LLMs and Large Vision-Language Models to understand scene semantics and generate efficient exploration strategies for object-goal navigation. A 3D modular scene representation, enriched with semantic descriptions, is dynamically pruned by an LLM-based mechanism to keep only task-relevant information, producing high-level sub-goals that guide exploration.</p>
+          <p><a href="https://openreview.net/forum?id=fRl85QEpgQ" target="_blank" rel="noopener">OpenReview →</a> · <a href="https://arxiv.org/pdf/2404.00318" target="_blank" rel="noopener">Full paper →</a> · <a href="https://youtu.be/pvr1uaObL9M" target="_blank" rel="noopener">Video demo →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>SplatR — Experience Goal Visual Rearrangement <span class="tag">CoRL 2024 workshop</span></summary>
+        <div class="body">
+          <p>Uses 3D Gaussian Splatting as a scene representation for the visual rearrangement task in Embodied AI, giving consistent, photo-realistic views of the current and goal states so they can be compared directly in image space. Dense feature matching with foundation-model features adds robustness and generalization; validated on the AI2-THOR rearrangement benchmark with improvements over prior state of the art.</p>
+          <p><a href="https://splat-r.github.io/" target="_blank" rel="noopener">Project page →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>Language-Conditioned Semantic Search-Based Policy <span class="tag">NeurIPS 2023, FMDM workshop</span></summary>
+        <div class="body">
+          <p>An online, search-based policy that acquires actions directly from the most similar manipulation trajectories in a demonstration dataset, sidestepping the generalization limits of typical RL/imitation-learning policies. Surpasses baselines on the CALVIN benchmark with strong zero-shot adaptation.</p>
+          <p><a href="https://openreview.net/forum?id=5wiFcIvy84" target="_blank" rel="noopener">OpenReview →</a> · <a href="https://arxiv.org/pdf/2312.05925" target="_blank" rel="noopener">Full paper →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>QueST — Semantic Monitors for Long-Horizon Tracking <span class="tag">ICLR 2026 workshop, CAO</span></summary>
+        <div class="body">
+          <p>Reframes long-horizon point tracking as monitoring rather than frame-to-frame correspondence: interaction-relevant entities become persistent semantic queries that attend globally over spatiotemporal video features, with lightweight 3D physical grounding to suppress drift under occlusion. On long-horizon articulated sequences from PartNet-Mobility in SAPIEN, QueST cuts terminal drift substantially (67.7% Absolute Point Error improvement over TAP-Net) versus RAFT-3D, CoTracker and TAP-Net.</p>
+          <p><a href="https://openreview.net/forum?id=GDVJCGDgN1#discussion" target="_blank" rel="noopener">OpenReview →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>UltrasODM — Dual-Stream Optical Flow Mamba for Freehand Ultrasound <span class="tag">AAAI Bridge, Jan 2026</span></summary>
+        <div class="body">
+          <p>Assists sonographers during freehand ultrasound acquisition through calibrated per-frame uncertainty, saliency-based diagnostics and actionable prompts — combining a contrastive ranking module, an optical-flow stream fused with Dual-Mamba temporal modules for 6-DoF pose estimation, and a human-in-the-loop layer with Bayesian uncertainty and clinician-calibrated thresholds. Reduces drift by 15.2%, distance error by 12.1%, and Hausdorff distance by 10.1% relative to prior work.</p>
+          <p><a href="https://arxiv.org/pdf/2512.07756" target="_blank" rel="noopener">Full paper →</a> · <a href="https://github.com/AnandMayank/UltrasODM" target="_blank" rel="noopener">Code →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>Context-aware 6D Pose Estimation using RGB-D data</summary>
+        <div class="body">
+          <p>An architecture for 6D object pose estimation that incorporates contextual awareness, treating symmetric and non-symmetric objects with different estimator/refiner networks. On the LineMOD benchmark this improves accuracy by roughly 3.2% over the prior state of the art (DenseFusion) while keeping inference fast enough for real-time use.</p>
+          <p><a href="https://doi.org/10.1007/s11042-023-17524-x" target="_blank" rel="noopener">Journal paper →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>GI-NNet &amp; RGI-NNet — Grasp pose prediction with limited data</summary>
+        <div class="body">
+          <p>GI-NNet (Generative Inception Neural Network) predicts antipodal robotic grasps on seen and unseen objects, reaching 98.87% grasp-pose accuracy on the Cornell Grasping Dataset with a third of the trainable parameters of prior approaches — though it still needs 90% of labelled data. RGI-NNet attaches GI-NNet as a decoder of a Vector-Quantized VAE so the model can also learn from unlabelled data; trained with just 50% labelled data plus VQ-VAE latent embeddings it produces the best results, between 92.13% and 97.75% grasp-pose accuracy, verified on Anukul (Baxter) hardware.</p>
+          <p><a href="https://link.springer.com/article/10.1007/s10489-021-03011-z" target="_blank" rel="noopener">Journal paper →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>Safe Human-aware Robot Navigation in Warehouses <span class="tag">US NSF Grant No. 2143435</span></summary>
+        <div class="body">
+          <p>Warehouse robot fleets carry products to human co-workers whose repetitive packing work risks long-term injury. The project targets (1) modelling human behaviour, (2) socially-aware navigation among human co-workers, and (3) intelligent manipulation for packing — with a safe, human-aware Robot Crowd Navigation approach using accelerated Reinforcement Learning and Human Motion Prediction, plus slim/sparse network architectures for intelligent robot grasping, evaluated in simulation and re-created warehouse environments.</p>
+          <p><a href="https://drive.google.com/file/d/1u80z88DianxiS4954G0jpid0Q0DTA8A4/view?usp=drive_link" target="_blank" rel="noopener">Project detail →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>Simulation-Aided Anticipatory Congestion Avoidance for Warehouses <span class="tag">IEEE CASE 2022, Mexico City</span></summary>
+        <div class="body">
+          <p>A modular warehouse simulator modelling order generation, fulfillment scheduling, picking, sorting, robot travel, charging, and intersection/congestion management. Analyzing warehouse performance with fundamental transportation-flow diagrams enables congestion-aware planning; results show roughly 5% improvement in order-fulfillment time and pick throughput.</p>
+          <p><a href="https://drive.google.com/file/d/1p5TYhFO2SwJIbWs43CvJdgklxM5JNXjz/view?usp=drive_link" target="_blank" rel="noopener">Project detail →</a></p>
+        </div>
+      </details>
+
+      <details class="group">
+        <summary>Earlier grasp-learning work: VQ-VAE manifolds, Pix2Pix GAN rectangles, evolutionary + RL manipulation</summary>
+        <div class="body">
+          <ul>
+            <li><strong>Robotic Grasp Detection by Learning Representation in a Vector Quantized Manifold</strong> — first application of a VAE to robotic grasp detection; a semi-supervised approach that generalizes beyond the Cornell Grasping Dataset by also using unlabelled data. (<a href="https://ieeexplore.ieee.org/document/9179578" target="_blank" rel="noopener">IEEE Xplore →</a>)</li>
+            <li><strong>Regression-based robotic grasp detection using Deep Learning and Autoencoders</strong> — a ResNet-50 regression stage proposes grasp rectangles, refined by an autoencoder quality-scoring stage; 75.34–75.81% accuracy on the Cornell dataset. (<a href="https://ieeexplore.ieee.org/document/9312104" target="_blank" rel="noopener">IEEE Xplore →</a>)</li>
+            <li><strong>Generating Quality Grasp Rectangles using Pix2Pix-GAN</strong> — an end-to-end pipeline that produces and embeds grasp rectangles onto objects, translating pose to the object's centroid; verified on the Anukul/Baxter 7-DOF robot, reaching 87.79% accuracy. (<a href="https://www.youtube.com/watch?v=2C9QBbBSxUk" target="_blank" rel="noopener">Demo video →</a>)</li>
+            <li><strong>Robotic grasp manipulation using evolutionary computing and deep reinforcement learning</strong> — decomposes grasp pose estimation into position learning (genetic algorithm, regression, pseudoinverse methods) and orientation learning (a "grasp deep Q-network," GDQN, benchmarked against Modified VGG16). (<a href="https://www.springerprofessional.de/en/robotic-grasp-manipulation-using-evolutionary-computing-and-deep/18772640" target="_blank" rel="noopener">Journal paper →</a>)</li>
+          </ul>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="manipulation" class="panel-light">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Robot manipulation</span>
+        <h2>Kinematics, control &amp; learned locomotion</h2>
+      </div>
+      <details class="group">
+        <summary>Inverse kinematics of redundant robots using Invertible Neural Networks</summary>
+        <div class="body">
+          <p>Learning inverse kinematics for humanoid and collaborative robots is multivalued and often not analytically solvable. The work shows empirically that density constraints on INN latent variables during training can be replaced by an ex-post density-estimation step — letting latent variables follow an arbitrarily complex distribution while avoiding posterior mismatch — validated on planar redundant serial manipulators.</p>
+          <p><a href="https://ai-2-ase.github.io/papers/30%5cCameraReady%5cCamera_Ready_AAAI_Workshop_AI2ASE.pdf" target="_blank" rel="noopener">Paper →</a></p>
+        </div>
+      </details>
+      <details class="group">
+        <summary>Behavior-based robot manipulation using Actor-Critic architecture</summary>
+        <div class="body">
+          <p>A multi-agent Evolutionary Actor-Critic Algorithm (EACA) gathers experience from multiple environments in parallel to learn grasping, pick-and-place and trajectory following directly, without a transition model. On an open-gym KUKA arm, the method reaches learning stability within 300 episodes versus 1000+ for standard actor-critic / A3C baselines.</p>
+          <p><a href="https://ieeexplore.ieee.org/abstract/document/9566102" target="_blank" rel="noopener">IEEE Xplore →</a></p>
+        </div>
+      </details>
+      <details class="group">
+        <summary>Trajectory learning for stable bipedal walking using sequential networks</summary>
+        <div class="body">
+          <p>GRU and LSTM models learn hip, knee and ankle joint trajectories in the sagittal and frontal planes, trained on PyBullet-simulated biped data. Both models learn simple walking patterns within ten episodes with an L2 regularizer; GRU is recommended as the first choice for simple modes given its far smaller parameter count.</p>
+          <p><a href="https://ieeexplore.ieee.org/document/9376558" target="_blank" rel="noopener">IEEE Xplore →</a></p>
+        </div>
+      </details>
+      <details class="group">
+        <summary>Cartesian-to-joint space mapping using Q-Learning</summary>
+        <div class="body">
+          <p>A reinforcement-learning approach to inverse kinematics for n-link planar manipulators that avoids Pieper's constraints. Workspace is discretized via Monte Carlo sampling and the Q-table updated with SARSA; the proposed algorithm keeps the Q-table small even as link count grows, and adds obstacle avoidance for static obstacles.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="emotion">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Real-time emotion recognition</span>
+        <h2>Reading affect for social robots</h2>
+      </div>
+      <details class="group">
+        <summary>Robust real-time emotion detection using CNN architecture</summary>
+        <div class="body">
+          <p>A CNN with roughly 90× fewer parameters than a vanilla CNN, and 50× fewer than contemporary state-of-the-art work, tested across eight datasets (Fer2013, CK/CK+, Chicago Face Database, JAFFE, FEI, IMFDB, TFEID and an in-house dataset). Achieves 74% accuracy — an improvement on the state of the art at reduced computational cost.</p>
+          <p><a href="https://link.springer.com/article/10.1007/s00521-019-04564-4" target="_blank" rel="noopener">Journal paper →</a></p>
+        </div>
+      </details>
+      <details class="group">
+        <summary>Attention-Guided Context-aware Emotional State Recognition</summary>
+        <div class="body">
+          <p>A model that reads both facial expression and background context, using an attention mechanism to boost the most relevant regions for prediction. Experiments compare facial-only versus facial-plus-context settings, with an 8% accuracy improvement on mostly spontaneous (not posed) imagery.</p>
+        </div>
+      </details>
+    </div>
+  </section>
+
+  <section id="funding" class="panel-dark">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Sponsored projects — at a glance</span>
+        <h2>Funding history</h2>
+      </div>
+      <div class="timeline">
+        <div class="t-row"><div class="t-when">2024–26</div><div><h4>US NSF – DST, joint grant with IIT Jammu, IIIT-M Gwalior &amp; Univ. of Wisconsin–Madison</h4><p>"Emergent Cooperative Behavior for Automated Vehicles at Intersections with Meta-Learning" — as Co-PI.</p></div></div>
+        <div class="t-row"><div class="t-when">2022–26</div><div><h4>NSF–IHFC / DST, with Univ. of Illinois Urbana-Champaign</h4><p>Safe Human-aware Robot Navigation in Warehouses, ₹50 lakh — as PI; completed Jan 2026.</p></div></div>
+        <div class="t-row"><div class="t-when">2022–26</div><div><h4>DAAD–DST Indo-German Grant, with Bielefeld University</h4><p>Planning Human-Robot Interactions with LLMs (TPN-73769) — as PI; completed Jan 2026, collaboration continues.</p></div></div>
+        <div class="t-row"><div class="t-when">2020–</div><div><h4>I-Hub Foundation for Cobotics (IHFC), NM-ICPS, DST</h4><p>Intelligent grasp manipulation for complex warehouse manipulation, ₹1.2 crore — as PI.</p></div></div>
+        <div class="t-row"><div class="t-when">Recent</div><div><h4>Indo-European Union consortium</h4><p>Robotics capacity development, €797,785, with IIIT-D, IIIT-Hyderabad and partner institutions.</p></div></div>
+        <div class="t-row"><div class="t-when">2005–2008</div><div><h4>Development of Prosthetic and Physiotherapy Devices (IRCB)</h4><p>₹1.7 crore mega-project — as Co-PI.</p></div></div>
+        <div class="t-row"><div class="t-when">2005–2006</div><div><h4>Indo-Swiss Joint Research Program (Project IT 35)</h4><p>Active prosthesis limbs for physically challenged persons using robotics technology — as PI.</p></div></div>
+        <div class="t-row"><div class="t-when">1995–2001</div><div><h4>AICTE &amp; MHRD, NIT Durgapur / IIT (ISM) Dhanbad</h4><p>Precision pointing technology for telemetry; sensor fusion strategies for robotics — as PI.</p></div></div>
+      </div>
+      <p style="margin-top:20px; font-size:.9rem; color:rgba(241,238,226,.65);">Additional outreach funding organized: DST-PAC expert-committee meetings, a Soft Computing workshop (2007, with Microsoft &amp; DRDO), a Summer School on Robotics (2014, with Microsoft, Nugenix &amp; National Instruments), and the Inspire Program &amp; Nobel Laureate Science Conclave (Dec 2014, DST). See the <a href="resume.html">Resume</a> page for the full itemised list.</p>
+    </div>
+  </section>
+
+  <section id="phd">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="eyebrow">Doctoral supervision</span>
+        <h2>17 Ph.D. scholars graduated</h2>
+        <p class="lede">Names, thesis titles, and — where known — current positions.</p>
+      </div>
+      <ol style="padding-left:1.2em;">
+        <li style="margin-bottom:.7em;">Fusion strategies for minimizing sensing-level uncertainty in manipulator control — Dr Debjani Mitra (2002), Professor, IIT (ISM) Dhanbad.</li>
+        <li style="margin-bottom:.7em;">Design and Analysis of Protocols for Self-Organized Wireless Sensor Networks — Dr Vijay Chaurasia (2010), Associate Professor, IIIT-Allahabad.</li>
+        <li style="margin-bottom:.7em;">Gesture-Based Communication for Humanoid Robots — Dr Jayshankar Prasad (2011), Professor &amp; Dean, CS Department, MVN University.</li>
+        <li style="margin-bottom:.7em;">Knowledge Discovery of Patterns in Temporal Databases for Humanoid Robot HOAP-2 — Dr Upasna Singh (2012), faculty, Army Institute of Technology, Pune.</li>
+        <li style="margin-bottom:.7em;">Secure Mobile Agent Based Communication for Real-Time Applications — Dr Shashank Srivastava (2014), faculty, MNNIT Allahabad.</li>
+        <li style="margin-bottom:.7em;">Development of Bio-Inspired Learning Algorithms for Knowledge Discovery — Dr Subhash Chandra Pandey (2016), faculty, BIT Mesra (Allahabad extension centre).</li>
+        <li style="margin-bottom:.7em;">Knowledge Discovery in Dynamic Social Networks — Ms Seema Mishra (Feb 2017), Silicon Valley, CA, USA.</li>
+        <li style="margin-bottom:.7em;">On Effective Human-Robot Interactions Based on Recognition and Association — Dr Avinash Singh (Dec 2016), Postdoc, Sweden.</li>
+        <li style="margin-bottom:.7em;">Human Robot Interactions Using Multiple Modes — Dr Neha Baranwal (Feb 2017), Postdoc, Sweden.</li>
+        <li style="margin-bottom:.7em;">Development of a Learning-Based Computational Model for Bipedal Walking Using Hybrid Automata — Dr Vijay Bhaskar Semwal (Jun 2017), Postdoc/teaching, Innopolis University, Russia, then Assistant Professor, NIT Rourkela.</li>
+        <li style="margin-bottom:.7em;">Architecture for Integration of Heterogeneous Component Frameworks of Robotics Software — Dr Ratnesh Srivastava (May 2018), Assistant Professor, Govind Ballabh Pant University, Uttarakhand.</li>
+        <li style="margin-bottom:.7em;">Locomotion Control of Bipedal Humanoid Robot Using Analytical and Machine Learning Approaches — Dr Manish Raj (Aug 2018), Associate Professor, Bennett University.</li>
+        <li style="margin-bottom:.7em;">Development of Intelligent Robot Grasping Strategies Using ML/DL for Cobotics — Dr Priya Shukla (Apr 2022), Machine Learning Engineer, Renishaw India, Pune.</li>
+        <li style="margin-bottom:.7em;">Real-Time Emotion Recognition by Humanoid Robots Using Multiple Modes — Dr Shruti Jaiswal (Nov 2022), AI Specialist, Bosch Global Software Technologies.</li>
+        <li style="margin-bottom:.7em;">Improving the Quality of Life for Intellectually Disabled Elderly People Using AI — Dr Gaurav Kumar Yadav (Dec 2023, jointly guided), Postdoctoral researcher, URV, Spain.</li>
+        <li style="margin-bottom:.7em;">Human Robot Interactions Using Efficient Semantic Mapping — Dr Aditya Singh (Apr 2024, jointly guided), Lead Perception Engineer, CNH Industrial.</li>
+        <li style="margin-bottom:.7em;">Vision-Based Robot Grasping Using Generative Artificial Intelligence — Dr Vandana Kushwaha (May 2024), currently with the TIH-IHFC project.</li>
+      </ol>
+      <p class="callout">Also supervised: 210+ B.Tech projects and 100+ M.Tech theses across Mechanical Engineering, IT, Robotics &amp; AI, and Machine Learning (as of 2022/2018), with further Ph.D. scholars in progress.</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site">
+  <div class="wrap">
+    <div>
+      <div class="f-name">G. C. Nandi</div>
+      <p class="small" style="max-width:40ch; color:rgba(241,238,226,.6);">Center of Intelligent Robotics, IIIT-Allahabad, Jhalwa Campus, Prayagraj (Allahabad) 211015, India.</p>
+    </div>
+    <nav class="f-links" aria-label="Footer">
+      <a href="index.html">Home</a>
+      <a href="resume.html">Resume</a>
+      <a href="research.html">Research</a>
+      <a href="publications.html">Publications</a>
+      <a href="study-materials.html">Study Materials</a>
+      <a href="fun-stuff.html">Fun Stuff</a>
+      <a href="contact.html">Contact</a>
+      <a href="https://cir.iiita.ac.in/" target="_blank" rel="noopener">CIR, IIIT-A</a>
+      <a href="https://scholar.google.com.sg/citations?user=cVdB1iwAAAAJ&hl=en" target="_blank" rel="noopener">Google Scholar</a>
+    </nav>
+    <p class="f-note">© <span id="year"></span> Gora Chand Nandi.</p>
+  </div>
+</footer>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
